@@ -11,6 +11,10 @@ Turn differences between published Dataverse columns into a regression checklist
 3. Inspect each before and after value. Add a tester and export Excel, CSV or an HTML report. All checks start as **Not run**. The tool does not execute tests.
 4. Compare the same snapshot on both sides as a control. Expect no detected differences.
 
+### Free regression checklist
+
+[Try nine manual checks for a Dataverse quote release](Dataverse-9-Checks.md) or [open the CSV](Dataverse-9-Checks.csv). Test a shorter text limit, a new priority choice and a required reference. The example includes checks for older records and imports.
+
 ## Compare your environments
 
 Use a sandbox where you have permission to read published metadata. Connect the source in XrmToolBox. Use **Connect target** or **Add environment** to attach the other connection. Choose the correct source and target, then enter the same table logical name for both. Capture each side and check its environment label and field count before comparing. Export your findings before changing environments or closing the tab.
