@@ -1,0 +1,9 @@
+{
+  "schema": "arviontech.fields.v1",
+  "table": "av_quote",
+  "fields": [
+    {"name":"av_reference","type":"String","required":"None","maxLength":100},
+    {"name":"av_priority","type":"Picklist","required":"None","options":[100,200]},
+    {"name":"av_description","type":"Memo","required":"None","maxLength":500}
+  ]
+}
